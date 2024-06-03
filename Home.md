@@ -38,3 +38,5 @@
 8. **Verificar el estado del servicio de MongoDB:**:
    ```sh
    sudo systemctl status mongod
+
+MongoDB. (n.d.). Install MongoDB Community Edition on Ubuntu. Recuperado de https://docs.mongodb.com/manual/tutorial/install-mongodb-on-ubuntu/
